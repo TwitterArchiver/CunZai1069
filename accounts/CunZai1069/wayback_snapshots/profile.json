@@ -1,27 +1,27 @@
 {
   "name": "存存之王",
   "username": "@CunZai1069",
-  "bio": "CS专业 | INTP | 重抑重焦 | 一切艺术 | 艰苦求生中…… | 私信看到就会回复的！个人网站https://www.cun-zai.com但是目前还在搭建中……@Guanyiwlz7是给",
+  "bio": "CS专业 | INTP | 重抑重焦 | 一切艺术 | 艰苦求生中…… | 私信看到就会回复的！个人网站 https://cun-zai.com or https://cun-zai.vip",
   "location": "",
   "link": "",
   "avatar": "avatar/avatar.jpg",
   "banner": "avatar/1500x500.jpg",
   "pinned": "2065313131057098790",
   "bio_entities": {
-    "mentions": [
-      {
-        "end": 97,
-        "start": 86,
-        "username": "Guanyiwlz7"
-      }
-    ],
     "urls": [
       {
         "display_url": "cun-zai.com",
-        "end": 75,
-        "expanded_url": "https://www.cun-zai.com",
-        "start": 52,
-        "url": "https://t.co/jvcfxxDPos"
+        "end": 76,
+        "expanded_url": "https://cun-zai.com",
+        "start": 53,
+        "url": "https://t.co/Ehr5XMYvpt"
+      },
+      {
+        "display_url": "cun-zai.vip",
+        "end": 103,
+        "expanded_url": "https://cun-zai.vip",
+        "start": 80,
+        "url": "https://t.co/SqKtvTFBr5"
       }
     ]
   },
