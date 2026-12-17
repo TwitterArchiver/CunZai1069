@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1942368986051796992",
+    "conversation_id": "2116840327386653174",
+    "created_at": "2026-11-01T10:30:37.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T11:30:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116840327386653174"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Leoctqs/status…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/Leoctqs/status/2116839610592723001",
+          "start": 6,
+          "url": "https://t.co/BMVwY8Rjou"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116840327386653174",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116839610592723001",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "nb，挂了 https://t.co/BMVwY8Rjou"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942368986051796992",
+        "conversation_id": "2116840327386653174",
+        "created_at": "2026-11-01T10:30:37.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:30:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116840327386653174"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Leoctqs/status…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/Leoctqs/status/2116839610592723001",
+              "start": 6,
+              "url": "https://t.co/BMVwY8Rjou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116840327386653174",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116839610592723001",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "nb，挂了 https://t.co/BMVwY8Rjou"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101239182144528384",
+        "conversation_id": "2116825689907511375",
+        "created_at": "2026-11-01T10:27:46.000Z",
+        "display_text_range": [
+          28,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:27:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116839610592723001"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1942368986051796992",
+              "start": 0,
+              "username": "CunZai1069"
+            },
+            {
+              "end": 27,
+              "id": "2063159075572158465",
+              "start": 12,
+              "username": "Bochichan250hh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116839610592723001",
+        "in_reply_to_user_id": "1942368986051796992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116829987345154309",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CunZai1069 @Bochichan250hh 看你妈也不爽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-07T23:44:03.000Z",
+        "description": "CS专业 | INTP | 重抑重焦 | 一切艺术 | 艰苦求生中…… | 私信看到就会回复的！个人网站https://t.co/jvcfxxDPos但是目前还在搭建中……@Guanyiwlz7是给",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 86,
+                "username": "Guanyiwlz7"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "cun-zai.com",
+                "end": 75,
+                "expanded_url": "https://www.cun-zai.com",
+                "start": 52,
+                "url": "https://t.co/jvcfxxDPos"
+              }
+            ]
+          }
+        },
+        "id": "1942368986051796992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116840327386653174",
+        "name": "存存之王",
+        "pinned_tweet_id": "2065313131057098790",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942368986051796992/1776093978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065415683622760449/W9azSrax_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 979,
+          "following_count": 1227,
+          "like_count": 4711,
+          "listed_count": 2,
+          "media_count": 120,
+          "tweet_count": 1422
+        },
+        "url": "",
+        "username": "CunZai1069",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-19T09:18:11.000Z",
+        "description": "",
+        "id": "2101239182144528384",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2116839834589577281",
+        "name": "Leo",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113230312809369600/4oMI06Vp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 50,
+          "like_count": 241,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 120
+        },
+        "url": "",
+        "username": "Leoctqs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

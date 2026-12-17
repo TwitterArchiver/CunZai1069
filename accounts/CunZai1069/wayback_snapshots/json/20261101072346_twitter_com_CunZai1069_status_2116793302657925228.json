@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1942368986051796992",
+    "conversation_id": "2116765098140418078",
+    "created_at": "2026-11-01T07:23:46.000Z",
+    "display_text_range": [
+      11,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T08:23:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116793302657925228"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1870339295174918144",
+          "start": 0,
+          "username": "xieyu_eat"
+        }
+      ],
+      "urls": [
+        {
+          "description": "问题描述 / Describe the bug 最近两个版本荣耀手机已经不能安装,关闭网络勉强能安装,还能使用.今天手机突然弹出隔离Flclah,(说是违法诈骗类软件)彻底无法使用了,关闭查杀工具,把软件添加到白名单也无法在使用了,而且重新安装直接无法安装,应该是云端认定此软件违法,希望大佬能更名或者找其他方法解决. 软件版本 / Version 最近两个版本 复现步骤 / To Repro...",
+          "display_url": "github.com/chen08209/FlCl…",
+          "end": 96,
+          "expanded_url": "https://github.com/chen08209/FlClash/issues/2901",
+          "images": [
+            {
+              "height": 600,
+              "url": "https://pbs.twimg.com/news_img/2116793306206420992/4hytnWzP?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2116793306206420992/4hytnWzP?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 73,
+          "status": 200,
+          "title": "本软件已经被国家盯上,希望能更名! · Issue #2901 · chen08209/FlClash",
+          "unwound_url": "https://github.com/chen08209/FlClash/issues/2901",
+          "url": "https://t.co/zbxPZtb52e"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116793302657925228",
+    "in_reply_to_user_id": "1870339295174918144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116786471067939212",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xieyu_eat 测了两个镜像的哈希，都一致。手机安装的时候也都显示禁止安装。找到了2901的issue，可以看看这个。可能就是荣耀有这个问题https://t.co/zbxPZtb52e"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942368986051796992",
+        "conversation_id": "2116765098140418078",
+        "created_at": "2026-11-01T07:23:46.000Z",
+        "display_text_range": [
+          11,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T08:23:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116793302657925228"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1870339295174918144",
+              "start": 0,
+              "username": "xieyu_eat"
+            }
+          ],
+          "urls": [
+            {
+              "description": "问题描述 / Describe the bug 最近两个版本荣耀手机已经不能安装,关闭网络勉强能安装,还能使用.今天手机突然弹出隔离Flclah,(说是违法诈骗类软件)彻底无法使用了,关闭查杀工具,把软件添加到白名单也无法在使用了,而且重新安装直接无法安装,应该是云端认定此软件违法,希望大佬能更名或者找其他方法解决. 软件版本 / Version 最近两个版本 复现步骤 / To Repro...",
+              "display_url": "github.com/chen08209/FlCl…",
+              "end": 96,
+              "expanded_url": "https://github.com/chen08209/FlClash/issues/2901",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2116793306206420992/4hytnWzP?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116793306206420992/4hytnWzP?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 73,
+              "status": 200,
+              "title": "本软件已经被国家盯上,希望能更名! · Issue #2901 · chen08209/FlClash",
+              "unwound_url": "https://github.com/chen08209/FlClash/issues/2901",
+              "url": "https://t.co/zbxPZtb52e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116793302657925228",
+        "in_reply_to_user_id": "1870339295174918144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116786471067939212",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xieyu_eat 测了两个镜像的哈希，都一致。手机安装的时候也都显示禁止安装。找到了2901的issue，可以看看这个。可能就是荣耀有这个问题https://t.co/zbxPZtb52e"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1870339295174918144",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2116765098140418078",
+        "created_at": "2026-11-01T06:56:37.000Z",
+        "display_text_range": [
+          12,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T07:56:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116786471067939212"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1942368986051796992",
+              "start": 0,
+              "username": "CunZai1069"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116786471067939212",
+        "in_reply_to_user_id": "1942368986051796992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116765098140418078",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CunZai1069 最近GitHub下载通道好像被污染了，可能这个真的有问题。我在国内镜像站下的就毛事没有"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-07T23:44:03.000Z",
+        "description": "CS专业 | INTP | 重抑重焦 | 一切艺术 | 艰苦求生中…… | 私信看到就会回复的！个人网站https://t.co/jvcfxxDPos但是目前还在搭建中……@Guanyiwlz7是给",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 86,
+                "username": "Guanyiwlz7"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "cun-zai.com",
+                "end": 75,
+                "expanded_url": "https://www.cun-zai.com",
+                "start": 52,
+                "url": "https://t.co/jvcfxxDPos"
+              }
+            ]
+          }
+        },
+        "id": "1942368986051796992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116793302657925228",
+        "name": "存存之王",
+        "pinned_tweet_id": "2065313131057098790",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942368986051796992/1776093978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065415683622760449/W9azSrax_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 982,
+          "following_count": 1228,
+          "like_count": 4697,
+          "listed_count": 2,
+          "media_count": 120,
+          "tweet_count": 1415
+        },
+        "url": "",
+        "username": "CunZai1069",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-21T05:23:44.000Z",
+        "description": "🇨🇳 | rhythm games & VALORANT＆Call of Duty Mobile＆Supercell games | not here for politics | open to making friends🇺🇳\n主要在音游/瓦/codm/BS/CR等圈子，不是很喜欢键政\n欢迎交友",
+        "id": "1870339295174918144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116792822963790112",
+        "name": "霽白偏軌",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1870339295174918144/1790526742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116788140690350080/Jr31hNNb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 39,
+          "like_count": 850,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 234
+        },
+        "url": "",
+        "username": "xieyu_eat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

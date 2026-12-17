@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1942368986051796992",
+    "conversation_id": "2116765098140418078",
+    "created_at": "2026-11-01T10:42:02.000Z",
+    "display_text_range": [
+      22,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T11:42:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116843201428631747"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2090775236090413056",
+          "start": 0,
+          "username": "Reverix0x"
+        },
+        {
+          "end": 21,
+          "id": "1870339295174918144",
+          "start": 11,
+          "username": "xieyu_eat"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116843201428631747",
+    "in_reply_to_user_id": "2090775236090413056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116842547964424512",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Reverix0x @xieyu_eat 这边几个渠道都算过了，sha256和md5都一致"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942368986051796992",
+        "conversation_id": "2116765098140418078",
+        "created_at": "2026-11-01T10:42:02.000Z",
+        "display_text_range": [
+          22,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:42:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116843201428631747"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2090775236090413056",
+              "start": 0,
+              "username": "Reverix0x"
+            },
+            {
+              "end": 21,
+              "id": "1870339295174918144",
+              "start": 11,
+              "username": "xieyu_eat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116843201428631747",
+        "in_reply_to_user_id": "2090775236090413056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116842547964424512",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Reverix0x @xieyu_eat 这边几个渠道都算过了，sha256和md5都一致"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090775236090413056",
+        "conversation_id": "2116765098140418078",
+        "created_at": "2026-11-01T10:39:27.000Z",
+        "display_text_range": [
+          23,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:39:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116842547964424512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1870339295174918144",
+              "start": 0,
+              "username": "xieyu_eat"
+            },
+            {
+              "end": 22,
+              "id": "1942368986051796992",
+              "start": 11,
+              "username": "CunZai1069"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116842547964424512",
+        "in_reply_to_user_id": "1870339295174918144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116786471067939212",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xieyu_eat @CunZai1069 有污染吗？先看看sha256是不是一样的吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-07T23:44:03.000Z",
+        "description": "CS专业 | INTP | 重抑重焦 | 一切艺术 | 艰苦求生中…… | 私信看到就会回复的！个人网站https://t.co/jvcfxxDPos但是目前还在搭建中……@Guanyiwlz7是给",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 86,
+                "username": "Guanyiwlz7"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "cun-zai.com",
+                "end": 75,
+                "expanded_url": "https://www.cun-zai.com",
+                "start": 52,
+                "url": "https://t.co/jvcfxxDPos"
+              }
+            ]
+          }
+        },
+        "id": "1942368986051796992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116843201428631747",
+        "name": "存存之王",
+        "pinned_tweet_id": "2065313131057098790",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942368986051796992/1776093978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065415683622760449/W9azSrax_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 979,
+          "following_count": 1227,
+          "like_count": 4713,
+          "listed_count": 2,
+          "media_count": 120,
+          "tweet_count": 1423
+        },
+        "url": "",
+        "username": "CunZai1069",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T12:17:15.000Z",
+        "description": "苦逼山东初三生\n最最最最最好的姐姐 @bpmiea\n\nMtF🏳️‍⚧️|GAHT 2026.8.12土色+泰补+十倍凝胶|无证含糖🍥\n出柜2026/9/2 家长党\n\ncpp/kotlin | OIer\n\n生日2012.1.5|体重55kg|身高169cm\n求同类互fo|爱喝魔爪|ENTP-T",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 18,
+                "username": "bpmiea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/Reverix0x/",
+                "end": 23,
+                "expanded_url": "https://github.com/Reverix0x/",
+                "start": 0,
+                "url": "https://t.co/AiI7MiOgaG"
+              }
+            ]
+          }
+        },
+        "id": "2090775236090413056",
+        "is_identity_verified": false,
+        "location": "Jinan Shizhong District",
+        "most_recent_tweet_id": "2116842547964424512",
+        "name": "Reverix0x🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2095493227285790923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090775236090413056/1788453307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090775297293705216/1Q1yp1Ep_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 500,
+          "following_count": 16,
+          "like_count": 842,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 451
+        },
+        "url": "https://t.co/AiI7MiOgaG",
+        "username": "Reverix0x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-21T05:23:44.000Z",
+        "description": "🇨🇳 | rhythm games & VALORANT＆Call of Duty Mobile＆Supercell games | not here for politics | open to making friends🇺🇳\n主要在音游/瓦/codm/BS/CR等圈子，不是很喜欢键政\n欢迎交友",
+        "id": "1870339295174918144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116797198902186457",
+        "name": "霽白偏軌",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1870339295174918144/1790526742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116788140690350080/Jr31hNNb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 39,
+          "like_count": 859,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 238
+        },
+        "url": "",
+        "username": "xieyu_eat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

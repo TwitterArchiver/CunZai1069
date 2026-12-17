@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1942368986051796992",
+    "conversation_id": "2114639256459288824",
+    "created_at": "2026-10-27T03:51:06.000Z",
+    "display_text_range": [
+      14,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T04:51:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114927844736602225"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1939340198841831424",
+          "start": 0,
+          "username": "Elina_TY_322"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114927844736602225",
+    "in_reply_to_user_id": "1939340198841831424",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114829546776363473",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Elina_TY_322 心理疾病和精神疾病还是有差别的。前者可以自我调节，后者是生理意义上的病，需要吃药。抗抑郁药物没什么成瘾性，一次吃太多还会有血清素综合征(。如果感觉长期情绪低落值得去检查一下"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942368986051796992",
+        "conversation_id": "2114639256459288824",
+        "created_at": "2026-10-27T03:51:06.000Z",
+        "display_text_range": [
+          14,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T04:51:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114927844736602225"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1939340198841831424",
+              "start": 0,
+              "username": "Elina_TY_322"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114927844736602225",
+        "in_reply_to_user_id": "1939340198841831424",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114829546776363473",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Elina_TY_322 心理疾病和精神疾病还是有差别的。前者可以自我调节，后者是生理意义上的病，需要吃药。抗抑郁药物没什么成瘾性，一次吃太多还会有血清素综合征(。如果感觉长期情绪低落值得去检查一下"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939340198841831424",
+        "conversation_id": "2114639256459288824",
+        "created_at": "2026-10-26T21:20:30.000Z",
+        "display_text_range": [
+          12,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T22:20:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114829546776363473"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1942368986051796992",
+              "start": 0,
+              "username": "CunZai1069"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114829546776363473",
+        "in_reply_to_user_id": "1942368986051796992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 205,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114639256459288824",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CunZai1069 我朋友說看心理醫生沒什麼用，而且藥會吃上癮，這是真的嗎？我還要去看嗎？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-07T23:44:03.000Z",
+        "description": "CS专业 | INTP | 重抑重焦 | 一切艺术 | 艰苦求生中…… | 私信看到就会回复的！个人网站https://t.co/jvcfxxDPos但是目前还在搭建中……@Guanyiwlz7是给",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 86,
+                "username": "Guanyiwlz7"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "cun-zai.com",
+                "end": 75,
+                "expanded_url": "https://www.cun-zai.com",
+                "start": 52,
+                "url": "https://t.co/jvcfxxDPos"
+              }
+            ]
+          }
+        },
+        "id": "1942368986051796992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114927844736602225",
+        "name": "存存之王",
+        "pinned_tweet_id": "2065313131057098790",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942368986051796992/1776093978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065415683622760449/W9azSrax_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 978,
+          "following_count": 1220,
+          "like_count": 4665,
+          "listed_count": 2,
+          "media_count": 119,
+          "tweet_count": 1407
+        },
+        "url": "",
+        "username": "CunZai1069",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T15:08:51.000Z",
+        "description": "人類！！！滅亡！！！🇭🇰🇭🇰🇭🇰🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝🦝請愛我請救救我",
+        "id": "1939340198841831424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114831367402131782",
+        "name": "Oreo",
+        "pinned_tweet_id": "1939350589592457635",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939340198841831424/1760947356",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1939348382058733568/FzbtVGzL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 187,
+          "like_count": 4029,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 1068
+        },
+        "url": "",
+        "username": "Elina_TY_322",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

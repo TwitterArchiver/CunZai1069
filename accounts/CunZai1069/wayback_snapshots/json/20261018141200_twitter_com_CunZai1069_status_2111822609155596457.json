@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1942368986051796992",
+    "conversation_id": "2111545150518571134",
+    "created_at": "2026-10-18T14:12:00.000Z",
+    "display_text_range": [
+      15,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:12:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111822609155596457"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1789517934227820544",
+          "start": 0,
+          "username": "llzxhwrt97853"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111822609155596457",
+    "in_reply_to_user_id": "1789517934227820544",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111742561408958577",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@llzxhwrt97853 我再把乐理学学，现在有点写的不成样子（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942368986051796992",
+        "conversation_id": "2111545150518571134",
+        "created_at": "2026-10-18T14:12:00.000Z",
+        "display_text_range": [
+          15,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:12:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111822609155596457"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1789517934227820544",
+              "start": 0,
+              "username": "llzxhwrt97853"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111822609155596457",
+        "in_reply_to_user_id": "1789517934227820544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111742561408958577",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@llzxhwrt97853 我再把乐理学学，现在有点写的不成样子（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1789517934227820544",
+        "conversation_id": "2111545150518571134",
+        "created_at": "2026-10-18T08:53:55.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T09:53:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111742561408958577"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1942368986051796992",
+              "start": 0,
+              "username": "CunZai1069"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111742561408958577",
+        "in_reply_to_user_id": "1942368986051796992",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111545150518571134",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CunZai1069 那去写歌（"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-07T23:44:03.000Z",
+        "description": "CS专业 | INTP | 重抑重焦 | 一切艺术 | 艰苦求生中…… | 私信看到就会回复的！个人网站https://t.co/jvcfxxDPos但是目前还在搭建中……@Guanyiwlz7是给",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 86,
+                "username": "Guanyiwlz7"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "cun-zai.com",
+                "end": 75,
+                "expanded_url": "https://www.cun-zai.com",
+                "start": 52,
+                "url": "https://t.co/jvcfxxDPos"
+              }
+            ]
+          }
+        },
+        "id": "1942368986051796992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111822609155596457",
+        "name": "存存之王",
+        "pinned_tweet_id": "2065313131057098790",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942368986051796992/1776093978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065415683622760449/W9azSrax_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 980,
+          "following_count": 1227,
+          "like_count": 4649,
+          "listed_count": 2,
+          "media_count": 116,
+          "tweet_count": 1402
+        },
+        "url": "",
+        "username": "CunZai1069",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-12T04:48:33.000Z",
+        "description": "bio可能会改但是@不会改\n置顶经历/……/08/26.5才开始hrt的胆小鬼+小资历/mtf/跨同/陕/玩游戏/oder/曾经紫餐/深柜并且不打算出柜除非哪天瞒不住了/tg:@llzxhwrt97853/",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 88,
+                "username": "llzxhwrt97853"
+              }
+            ]
+          }
+        },
+        "id": "1789517934227820544",
+        "is_identity_verified": false,
+        "location": "柜子",
+        "most_recent_tweet_id": "2111821448067109253",
+        "name": "天才莫祈",
+        "pinned_tweet_id": "2105427974883598676",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1789517934227820544/1754536041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052001172828094464/KXljE6W4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 615,
+          "following_count": 1226,
+          "like_count": 35735,
+          "listed_count": 1,
+          "media_count": 346,
+          "tweet_count": 3912
+        },
+        "url": "",
+        "username": "llzxhwrt97853",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

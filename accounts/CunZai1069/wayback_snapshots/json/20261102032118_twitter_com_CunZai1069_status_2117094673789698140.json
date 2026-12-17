@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1942368986051796992",
+    "conversation_id": "2116765098140418078",
+    "created_at": "2026-11-02T03:21:18.000Z",
+    "display_text_range": [
+      7,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T04:21:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117094673789698140"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1586200855539118080",
+          "start": 0,
+          "username": "Pv42N"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117094673789698140",
+    "in_reply_to_user_id": "1586200855539118080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117044546001609123",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Pv42N 不是杀毒检测的问题，这个是强制禁止安装。实际飞行模式断网就行。或者用adb不就行了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1942368986051796992",
+        "conversation_id": "2116765098140418078",
+        "created_at": "2026-11-02T03:21:18.000Z",
+        "display_text_range": [
+          7,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T04:21:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117094673789698140"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1586200855539118080",
+              "start": 0,
+              "username": "Pv42N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117094673789698140",
+        "in_reply_to_user_id": "1586200855539118080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117044546001609123",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Pv42N 不是杀毒检测的问题，这个是强制禁止安装。实际飞行模式断网就行。或者用adb不就行了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1586200855539118080",
+        "conversation_id": "2116765098140418078",
+        "created_at": "2026-11-02T00:02:07.000Z",
+        "display_text_range": [
+          12,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T01:02:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117044546001609123"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1942368986051796992",
+              "start": 0,
+              "username": "CunZai1069"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117044546001609123",
+        "in_reply_to_user_id": "1942368986051796992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 64,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116765098140418078",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CunZai1069 打开手机杀毒，关掉风险软件监测，这都不会玩个毛啊，还是别翻了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-07T23:44:03.000Z",
+        "description": "CS专业 | INTP | 重抑重焦 | 一切艺术 | 艰苦求生中…… | 私信看到就会回复的！个人网站https://t.co/jvcfxxDPos但是目前还在搭建中……@Guanyiwlz7是给",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 86,
+                "username": "Guanyiwlz7"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "cun-zai.com",
+                "end": 75,
+                "expanded_url": "https://www.cun-zai.com",
+                "start": 52,
+                "url": "https://t.co/jvcfxxDPos"
+              }
+            ]
+          }
+        },
+        "id": "1942368986051796992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117094673789698140",
+        "name": "存存之王",
+        "pinned_tweet_id": "2065313131057098790",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942368986051796992/1776093978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065415683622760449/W9azSrax_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 994,
+          "following_count": 1226,
+          "like_count": 4767,
+          "listed_count": 2,
+          "media_count": 120,
+          "tweet_count": 1426
+        },
+        "url": "",
+        "username": "CunZai1069",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-29T03:39:03.000Z",
+        "description": "Crypto will eat the world ∠( ᐛ 」∠)_ _ _ # Bitcoin  🧊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "accounts.binance.com/register?ref=5…",
+                "end": 23,
+                "expanded_url": "https://accounts.binance.com/register?ref=508948846",
+                "start": 0,
+                "url": "https://t.co/u0IUakbGQF"
+              }
+            ]
+          }
+        },
+        "id": "1586200855539118080",
+        "is_identity_verified": true,
+        "location": "東京",
+        "most_recent_tweet_id": "2117044546001609123",
+        "name": "头号玩家",
+        "pinned_tweet_id": "2071982516379193714",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586200855539118080/1785335948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112206281130008576/YWP8gydj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 145,
+          "following_count": 2501,
+          "like_count": 670,
+          "listed_count": 4,
+          "media_count": 263,
+          "tweet_count": 1122
+        },
+        "url": "https://t.co/u0IUakbGQF",
+        "username": "Pv42N",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
